@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Program13\obj\Debug\Program13.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Program13\obj\Debug\Program13.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Program13\obj\Debug\Program13.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Program13\bin\Debug\Program13.exe.config
+C:\Users\HP\source\repos\Program13\bin\Debug\Program13.exe
+C:\Users\HP\source\repos\Program13\bin\Debug\Program13.pdb
+C:\Users\HP\source\repos\Program13\obj\Debug\Program13.exe
+C:\Users\HP\source\repos\Program13\obj\Debug\Program13.pdb

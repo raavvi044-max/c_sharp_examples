@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Program9\bin\Debug\Program9.exe.config
+C:\Users\HP\source\repos\Program9\bin\Debug\Program9.exe
+C:\Users\HP\source\repos\Program9\bin\Debug\Program9.pdb
+C:\Users\HP\source\repos\Program9\obj\Debug\Program9.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Program9\obj\Debug\Program9.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Program9\obj\Debug\Program9.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Program9\obj\Debug\Program9.exe
+C:\Users\HP\source\repos\Program9\obj\Debug\Program9.pdb

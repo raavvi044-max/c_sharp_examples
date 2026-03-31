@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "OOP_Example8/1.0.0": {
+        "dependencies": {
+          "Field5": "1.0.0"
+        },
+        "runtime": {
+          "OOP_Example8.dll": {}
+        }
+      },
+      "Field5/1.0.0": {
+        "runtime": {
+          "Field5.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OOP_Example8/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Field5/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

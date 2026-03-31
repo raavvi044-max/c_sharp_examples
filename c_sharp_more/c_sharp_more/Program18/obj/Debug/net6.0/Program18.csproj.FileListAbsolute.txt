@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.AssemblyInfo.cs
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Program18\bin\Debug\net6.0\Program18.exe
+C:\Users\HP\source\repos\Program18\bin\Debug\net6.0\Program18.deps.json
+C:\Users\HP\source\repos\Program18\bin\Debug\net6.0\Program18.runtimeconfig.json
+C:\Users\HP\source\repos\Program18\bin\Debug\net6.0\Program18.dll
+C:\Users\HP\source\repos\Program18\bin\Debug\net6.0\Program18.pdb
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.dll
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\refint\Program18.dll
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.pdb
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\Program18.genruntimeconfig.cache
+C:\Users\HP\source\repos\Program18\obj\Debug\net6.0\ref\Program18.dll

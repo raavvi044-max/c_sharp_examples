@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Program10\bin\Debug\Program10.exe.config
+C:\Users\HP\source\repos\Program10\bin\Debug\Program10.exe
+C:\Users\HP\source\repos\Program10\bin\Debug\Program10.pdb
+C:\Users\HP\source\repos\Program10\obj\Debug\Program10.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Program10\obj\Debug\Program10.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Program10\obj\Debug\Program10.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Program10\obj\Debug\Program10.exe
+C:\Users\HP\source\repos\Program10\obj\Debug\Program10.pdb

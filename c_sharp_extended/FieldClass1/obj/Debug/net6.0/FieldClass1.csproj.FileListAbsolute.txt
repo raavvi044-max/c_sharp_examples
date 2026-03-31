@@ -1,0 +1,12 @@
+C:\Users\HP\source\repos\FieldClass1\bin\Debug\net6.0\FieldClass1.deps.json
+C:\Users\HP\source\repos\FieldClass1\bin\Debug\net6.0\FieldClass1.dll
+C:\Users\HP\source\repos\FieldClass1\bin\Debug\net6.0\FieldClass1.pdb
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.AssemblyInfo.cs
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.dll
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\refint\FieldClass1.dll
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\FieldClass1.pdb
+C:\Users\HP\source\repos\FieldClass1\obj\Debug\net6.0\ref\FieldClass1.dll

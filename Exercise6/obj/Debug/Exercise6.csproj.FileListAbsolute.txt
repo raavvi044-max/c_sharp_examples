@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Exercise6\bin\Debug\Exercise6.exe.config
+C:\Users\HP\source\repos\Exercise6\bin\Debug\Exercise6.exe
+C:\Users\HP\source\repos\Exercise6\bin\Debug\Exercise6.pdb
+C:\Users\HP\source\repos\Exercise6\obj\Debug\Exercise6.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Exercise6\obj\Debug\Exercise6.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Exercise6\obj\Debug\Exercise6.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Exercise6\obj\Debug\Exercise6.exe
+C:\Users\HP\source\repos\Exercise6\obj\Debug\Exercise6.pdb

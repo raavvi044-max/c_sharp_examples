@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\for_loop_example\bin\Debug\net6.0\for_loop_example.exe
+C:\Users\HP\source\repos\for_loop_example\bin\Debug\net6.0\for_loop_example.deps.json
+C:\Users\HP\source\repos\for_loop_example\bin\Debug\net6.0\for_loop_example.runtimeconfig.json
+C:\Users\HP\source\repos\for_loop_example\bin\Debug\net6.0\for_loop_example.dll
+C:\Users\HP\source\repos\for_loop_example\bin\Debug\net6.0\for_loop_example.pdb
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.AssemblyInfo.cs
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.dll
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\refint\for_loop_example.dll
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.pdb
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\for_loop_example.genruntimeconfig.cache
+C:\Users\HP\source\repos\for_loop_example\obj\Debug\net6.0\ref\for_loop_example.dll

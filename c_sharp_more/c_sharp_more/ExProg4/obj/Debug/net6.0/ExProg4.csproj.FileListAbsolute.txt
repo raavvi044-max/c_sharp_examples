@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\ExProg4\bin\Debug\net6.0\ExProg4.exe
+C:\Users\HP\source\repos\ExProg4\bin\Debug\net6.0\ExProg4.deps.json
+C:\Users\HP\source\repos\ExProg4\bin\Debug\net6.0\ExProg4.runtimeconfig.json
+C:\Users\HP\source\repos\ExProg4\bin\Debug\net6.0\ExProg4.dll
+C:\Users\HP\source\repos\ExProg4\bin\Debug\net6.0\ExProg4.pdb
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.AssemblyInfo.cs
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.dll
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\refint\ExProg4.dll
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.pdb
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ExProg4.genruntimeconfig.cache
+C:\Users\HP\source\repos\ExProg4\obj\Debug\net6.0\ref\ExProg4.dll

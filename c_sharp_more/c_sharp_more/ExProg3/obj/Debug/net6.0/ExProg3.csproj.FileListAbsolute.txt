@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.AssemblyInfo.cs
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\ExProg3\bin\Debug\net6.0\ExProg3.exe
+C:\Users\HP\source\repos\ExProg3\bin\Debug\net6.0\ExProg3.deps.json
+C:\Users\HP\source\repos\ExProg3\bin\Debug\net6.0\ExProg3.runtimeconfig.json
+C:\Users\HP\source\repos\ExProg3\bin\Debug\net6.0\ExProg3.dll
+C:\Users\HP\source\repos\ExProg3\bin\Debug\net6.0\ExProg3.pdb
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.dll
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\refint\ExProg3.dll
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.pdb
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ExProg3.genruntimeconfig.cache
+C:\Users\HP\source\repos\ExProg3\obj\Debug\net6.0\ref\ExProg3.dll

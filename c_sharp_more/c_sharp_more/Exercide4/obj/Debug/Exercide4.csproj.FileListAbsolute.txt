@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Exercide4\bin\Debug\Exercide4.exe.config
+C:\Users\HP\source\repos\Exercide4\bin\Debug\Exercide4.exe
+C:\Users\HP\source\repos\Exercide4\bin\Debug\Exercide4.pdb
+C:\Users\HP\source\repos\Exercide4\obj\Debug\Exercide4.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Exercide4\obj\Debug\Exercide4.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Exercide4\obj\Debug\Exercide4.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Exercide4\obj\Debug\Exercide4.exe
+C:\Users\HP\source\repos\Exercide4\obj\Debug\Exercide4.pdb

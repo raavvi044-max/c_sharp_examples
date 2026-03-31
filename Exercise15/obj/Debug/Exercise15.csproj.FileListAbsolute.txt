@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Exercise15\bin\Debug\Exercise15.exe.config
+C:\Users\HP\source\repos\Exercise15\bin\Debug\Exercise15.exe
+C:\Users\HP\source\repos\Exercise15\bin\Debug\Exercise15.pdb
+C:\Users\HP\source\repos\Exercise15\obj\Debug\Exercise15.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Exercise15\obj\Debug\Exercise15.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Exercise15\obj\Debug\Exercise15.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Exercise15\obj\Debug\Exercise15.exe
+C:\Users\HP\source\repos\Exercise15\obj\Debug\Exercise15.pdb

@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\ExOperators\bin\Debug\net6.0\ExOperators.exe
+C:\Users\HP\source\repos\ExOperators\bin\Debug\net6.0\ExOperators.deps.json
+C:\Users\HP\source\repos\ExOperators\bin\Debug\net6.0\ExOperators.runtimeconfig.json
+C:\Users\HP\source\repos\ExOperators\bin\Debug\net6.0\ExOperators.dll
+C:\Users\HP\source\repos\ExOperators\bin\Debug\net6.0\ExOperators.pdb
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.AssemblyInfo.cs
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.dll
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\refint\ExOperators.dll
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.pdb
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ExOperators.genruntimeconfig.cache
+C:\Users\HP\source\repos\ExOperators\obj\Debug\net6.0\ref\ExOperators.dll

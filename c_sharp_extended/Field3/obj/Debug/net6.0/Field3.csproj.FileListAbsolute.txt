@@ -1,0 +1,12 @@
+C:\Users\HP\source\repos\Field3\bin\Debug\net6.0\Field3.deps.json
+C:\Users\HP\source\repos\Field3\bin\Debug\net6.0\Field3.dll
+C:\Users\HP\source\repos\Field3\bin\Debug\net6.0\Field3.pdb
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.AssemblyInfo.cs
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.dll
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\refint\Field3.dll
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\Field3.pdb
+C:\Users\HP\source\repos\Field3\obj\Debug\net6.0\ref\Field3.dll

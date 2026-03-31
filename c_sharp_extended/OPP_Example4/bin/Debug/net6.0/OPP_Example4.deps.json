@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "OPP_Example4/1.0.0": {
+        "dependencies": {
+          "FieldClass1": "1.0.0"
+        },
+        "runtime": {
+          "OPP_Example4.dll": {}
+        }
+      },
+      "FieldClass1/1.0.0": {
+        "runtime": {
+          "FieldClass1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OPP_Example4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FieldClass1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

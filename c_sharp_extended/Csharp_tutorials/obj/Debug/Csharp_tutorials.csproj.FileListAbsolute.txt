@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Csharp_tutorials\bin\Debug\Csharp_tutorials.exe.config
+C:\Users\HP\source\repos\Csharp_tutorials\bin\Debug\Csharp_tutorials.exe
+C:\Users\HP\source\repos\Csharp_tutorials\bin\Debug\Csharp_tutorials.pdb
+C:\Users\HP\source\repos\Csharp_tutorials\obj\Debug\Csharp_tutorials.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Csharp_tutorials\obj\Debug\Csharp_tutorials.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\Csharp_tutorials\obj\Debug\Csharp_tutorials.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Csharp_tutorials\obj\Debug\Csharp_tutorials.exe
+C:\Users\HP\source\repos\Csharp_tutorials\obj\Debug\Csharp_tutorials.pdb

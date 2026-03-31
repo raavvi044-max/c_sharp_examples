@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\Program20\bin\Debug\net6.0\Program20.exe
+C:\Users\HP\source\repos\Program20\bin\Debug\net6.0\Program20.deps.json
+C:\Users\HP\source\repos\Program20\bin\Debug\net6.0\Program20.runtimeconfig.json
+C:\Users\HP\source\repos\Program20\bin\Debug\net6.0\Program20.dll
+C:\Users\HP\source\repos\Program20\bin\Debug\net6.0\Program20.pdb
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.AssemblyInfo.cs
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.dll
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\refint\Program20.dll
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.pdb
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\Program20.genruntimeconfig.cache
+C:\Users\HP\source\repos\Program20\obj\Debug\net6.0\ref\Program20.dll

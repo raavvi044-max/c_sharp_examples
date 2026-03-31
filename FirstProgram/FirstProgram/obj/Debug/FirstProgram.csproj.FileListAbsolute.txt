@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\bin\Debug\FirstProgram.exe.config
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\bin\Debug\FirstProgram.exe
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\bin\Debug\FirstProgram.pdb
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\obj\Debug\FirstProgram.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\obj\Debug\FirstProgram.csproj.SuggestedBindingRedirects.cache
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\obj\Debug\FirstProgram.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\obj\Debug\FirstProgram.exe
+C:\Users\HP\source\repos\FirstProgram\FirstProgram\obj\Debug\FirstProgram.pdb

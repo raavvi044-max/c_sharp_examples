@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\goto_example\bin\Debug\net6.0\goto_example.exe
+C:\Users\HP\source\repos\goto_example\bin\Debug\net6.0\goto_example.deps.json
+C:\Users\HP\source\repos\goto_example\bin\Debug\net6.0\goto_example.runtimeconfig.json
+C:\Users\HP\source\repos\goto_example\bin\Debug\net6.0\goto_example.dll
+C:\Users\HP\source\repos\goto_example\bin\Debug\net6.0\goto_example.pdb
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.AssemblyInfo.cs
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.dll
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\refint\goto_example.dll
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.pdb
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\goto_example.genruntimeconfig.cache
+C:\Users\HP\source\repos\goto_example\obj\Debug\net6.0\ref\goto_example.dll
